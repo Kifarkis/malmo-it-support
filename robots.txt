@@ -5,4 +5,4 @@ Disallow: /private/
 Disallow: /.env
 Disallow: /.git/
 
-Sitemap: https://www.malmoit.se/sitemap.xml
+Sitemap: https://www.malmoitsupport.se/sitemap.xml
